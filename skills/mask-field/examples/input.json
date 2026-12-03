@@ -1,0 +1,11 @@
+{
+  "schema": [
+    "email",
+    "phone",
+    "address"
+  ],
+  "used": [
+    "email",
+    "phone"
+  ]
+}
